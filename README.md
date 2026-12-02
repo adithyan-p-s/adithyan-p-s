@@ -1,6 +1,6 @@
 # Hi, I'm Adithyan 👋
 
-**Aspiring Cybersecurity Analyst | CEH v13 Certified | VAPT & Web Application Security | SOC Fundamentals**
+**Aspiring SOC Analyst | CEH v13 Certified | SIEM & Log Analysis | VAPT & Web Application Security**
 
 Entry-level cybersecurity professional with a B.Com Finance background, building practical skills on both sides of security: **offensive** (VAPT and web application security) and **defensive** (SOC fundamentals, SIEM and log analysis). I learn through hands-on labs, documented projects and continuous practice.
 
@@ -10,18 +10,12 @@ Entry-level cybersecurity professional with a B.Com Finance background, building
 - 🏅 CEH v13 – Certified Ethical Hacker
 - 🛡️ ADCD v3 – Advanced Diploma in Cyber Defence
 - ⚔️ Offensive focus: VAPT, web application security, ethical hacking
-- 🛡️ Defensive focus: SOC fundamentals, security monitoring, log analysis, SIEM
+- 🛡️ Defensive focus: SOC fundamentals, security monitoring, Windows Security log analysis, SIEM and failed-login detection
 - 💻 Entry-level, learning through labs and documented security projects
 
 ## 🛠️ Skills & Tools
 
-<table>
-<tr>
-<th width="50%">⚔️ Offensive Security</th>
-<th width="50%">🛡️ Defensive Security</th>
-</tr>
-<tr>
-<td valign="top">
+### ⚔️ Offensive Security
 
 **Focus areas**
 - Vulnerability Assessment & Penetration Testing
@@ -38,28 +32,45 @@ Entry-level cybersecurity professional with a B.Com Finance background, building
 - SQLmap
 - Metasploit
 
-</td>
-<td valign="top">
+### 🛡️ Defensive Security
 
 **Focus areas**
 - SOC Fundamentals
 - Security Monitoring
-- Log Analysis
+- Windows Security Event Log Monitoring
+- Authentication Event Investigation (4624 & 4625)
+- Failed-Login Detection
+- SPL Search & Analysis
+- Rolling Five-Minute Detection Logic
 - SIEM Fundamentals
 - Basic Incident Detection & Analysis (learning)
 - Alert Triage Concepts (learning)
 
 **Tools**
-- Splunk
+- Splunk Enterprise
+- Windows Event Viewer
 - Wazuh
 
-</td>
-</tr>
-</table>
+**Supporting skills:** Linux & Kali Linux · Networking Fundamentals · Vulnerability Documentation & Reporting · Security Event Analysis
 
-**Supporting skills:** Linux & Kali Linux · Networking Fundamentals · Vulnerability Documentation & Reporting
+## 🚀 Featured Projects
 
-## 🚀 Featured Project
+### 🛡️ [SOC Log Monitoring and Brute-Force Attack Detection Using Splunk](https://github.com/adithyan-p-s/splunk-soc-log-monitoring-brute-force-detection)
+
+A hands-on SOC project using Splunk Enterprise to monitor Windows Security logs, investigate authentication events, and demonstrate rolling five-minute failed-login detection.
+
+**Project activities**
+- Collected and monitored Windows Security logs using Splunk Enterprise.
+- Investigated successful login events (Event ID 4624) and failed login events (Event ID 4625).
+- Analysed authentication activity using Splunk Search Processing Language (SPL).
+- Used SPL commands such as `rex`, `eval`, `where`, `stats`, `sort` and `streamstats` for log analysis.
+- Implemented rolling five-minute failed-login detection logic.
+- Created a dashboard to visualise authentication activity.
+- Documented investigation findings, SPL queries, screenshots and project limitations.
+
+**Tools:** Splunk Enterprise 10.0.1 · Windows 11 · Windows Event Viewer · SPL
+
+*Scope: Local Windows lab environment using controlled authentication tests. Detection-focused learning project; automatic alerting and attack prevention were not implemented.*
 
 ### 🔐 [Web Application VAPT Assessment – OWASP Juice Shop](https://github.com/adithyan-p-s/web-application-vapt-assessment)
 
@@ -73,7 +84,6 @@ A practical web application security assessment conducted in a controlled local 
 | **Deliverables** | Recon and enumeration output, screenshots, finding write-up, PDF report |
 
 **Assessment activities**
-
 - Reconnaissance using Nmap
 - Directory enumeration using Gobuster
 - HTTP request and response analysis using Burp Suite
@@ -82,10 +92,6 @@ A practical web application security assessment conducted in a controlled local 
 - Professional VAPT report preparation
 
 *Scope: local, intentionally vulnerable lab only. A focused learning project, not a full penetration test.*
-
-## 🧭 Next Project
-
-A documented **SOC / SIEM lab** using Wazuh or Splunk: log collection, alert review and basic detection write-ups, to match my VAPT work on the defensive side.
 
 ## 🏆 Certifications
 
